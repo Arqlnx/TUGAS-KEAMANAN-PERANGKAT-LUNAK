@@ -1,0 +1,39 @@
+com.example.simpleclock.app-annotation-experimental-1.4.0-0 C:\Users\ASUS\.gradle\caches\8.10\transforms\06cdd777e00c93d43a06fe65b629c290\transformed\annotation-experimental-1.4.0\res
+com.example.simpleclock.app-lifecycle-livedata-core-ktx-2.8.4-1 C:\Users\ASUS\.gradle\caches\8.10\transforms\09994e9d73ea4ba5b0a1adc380f597c2\transformed\lifecycle-livedata-core-ktx-2.8.4\res
+com.example.simpleclock.app-fragment-1.7.1-2 C:\Users\ASUS\.gradle\caches\8.10\transforms\198fe23d1809b765229ff8ba94612aec\transformed\fragment-1.7.1\res
+com.example.simpleclock.app-lifecycle-process-2.8.4-3 C:\Users\ASUS\.gradle\caches\8.10\transforms\1caaada2122cad53953c7be3f83711cd\transformed\lifecycle-process-2.8.4\res
+com.example.simpleclock.app-emoji2-views-helper-1.3.0-4 C:\Users\ASUS\.gradle\caches\8.10\transforms\1d3bd2c94642fccb1b5ec009977ee633\transformed\emoji2-views-helper-1.3.0\res
+com.example.simpleclock.app-lifecycle-runtime-release-5 C:\Users\ASUS\.gradle\caches\8.10\transforms\1db781fe6867ab0fbda94e98f07ac837\transformed\lifecycle-runtime-release\res
+com.example.simpleclock.app-material-1.12.0-6 C:\Users\ASUS\.gradle\caches\8.10\transforms\31e8ea1a8eeed68eabb87cb38b5e64b6\transformed\material-1.12.0\res
+com.example.simpleclock.app-appcompat-resources-1.7.0-7 C:\Users\ASUS\.gradle\caches\8.10\transforms\34463f8c0634351bf2b14a500c0da0c7\transformed\appcompat-resources-1.7.0\res
+com.example.simpleclock.app-activity-1.8.1-8 C:\Users\ASUS\.gradle\caches\8.10\transforms\36278d8580f93b33f2318d3094206e66\transformed\activity-1.8.1\res
+com.example.simpleclock.app-coordinatorlayout-1.1.0-9 C:\Users\ASUS\.gradle\caches\8.10\transforms\42781fdb2f53622b815a1023c1ed6632\transformed\coordinatorlayout-1.1.0\res
+com.example.simpleclock.app-savedstate-ktx-1.2.1-10 C:\Users\ASUS\.gradle\caches\8.10\transforms\450845cd06ff8940feae022bcbe7c906\transformed\savedstate-ktx-1.2.1\res
+com.example.simpleclock.app-activity-ktx-1.8.1-11 C:\Users\ASUS\.gradle\caches\8.10\transforms\55d1bf78a318c24dd552a017ed51ce61\transformed\activity-ktx-1.8.1\res
+com.example.simpleclock.app-lifecycle-viewmodel-ktx-2.8.4-12 C:\Users\ASUS\.gradle\caches\8.10\transforms\5b2758c7909ce1666d7bd399ceb637e9\transformed\lifecycle-viewmodel-ktx-2.8.4\res
+com.example.simpleclock.app-lifecycle-livedata-2.8.4-13 C:\Users\ASUS\.gradle\caches\8.10\transforms\637e9e06c964cf892f92a0397bfe3965\transformed\lifecycle-livedata-2.8.4\res
+com.example.simpleclock.app-core-1.13.1-14 C:\Users\ASUS\.gradle\caches\8.10\transforms\65560fcc91ee0d97cbdb3a4485fd139f\transformed\core-1.13.1\res
+com.example.simpleclock.app-lifecycle-viewmodel-savedstate-2.8.4-15 C:\Users\ASUS\.gradle\caches\8.10\transforms\7b1eedd1d06adcd137c02bc602b2b23d\transformed\lifecycle-viewmodel-savedstate-2.8.4\res
+com.example.simpleclock.app-startup-runtime-1.1.1-16 C:\Users\ASUS\.gradle\caches\8.10\transforms\7cc5f82cb2a0ea5e930f5643ddf821e0\transformed\startup-runtime-1.1.1\res
+com.example.simpleclock.app-lifecycle-livedata-core-2.8.4-17 C:\Users\ASUS\.gradle\caches\8.10\transforms\856364829819dd5803e7b49da7204a05\transformed\lifecycle-livedata-core-2.8.4\res
+com.example.simpleclock.app-emoji2-1.3.0-18 C:\Users\ASUS\.gradle\caches\8.10\transforms\88895a2c2dd93fb25e422827e65202da\transformed\emoji2-1.3.0\res
+com.example.simpleclock.app-constraintlayout-2.1.4-19 C:\Users\ASUS\.gradle\caches\8.10\transforms\89a24ff8937781e1b7023111f68e39ea\transformed\constraintlayout-2.1.4\res
+com.example.simpleclock.app-core-ktx-1.13.1-20 C:\Users\ASUS\.gradle\caches\8.10\transforms\8a3850e179cee6df08afe8fcb7ec30b1\transformed\core-ktx-1.13.1\res
+com.example.simpleclock.app-core-runtime-2.2.0-21 C:\Users\ASUS\.gradle\caches\8.10\transforms\a9eabe5f091a59e81a238e70b54055ea\transformed\core-runtime-2.2.0\res
+com.example.simpleclock.app-drawerlayout-1.1.1-22 C:\Users\ASUS\.gradle\caches\8.10\transforms\abb3e80f099817f24e7fa673ab50a7ac\transformed\drawerlayout-1.1.1\res
+com.example.simpleclock.app-transition-1.5.0-23 C:\Users\ASUS\.gradle\caches\8.10\transforms\c1d84b47622271bd4583a033ce4fc9e9\transformed\transition-1.5.0\res
+com.example.simpleclock.app-appcompat-1.7.0-24 C:\Users\ASUS\.gradle\caches\8.10\transforms\c2fe44131c9196d7a70122735ea25016\transformed\appcompat-1.7.0\res
+com.example.simpleclock.app-viewpager2-1.0.0-25 C:\Users\ASUS\.gradle\caches\8.10\transforms\d6329726030ccdd1079cad8dcc774d08\transformed\viewpager2-1.0.0\res
+com.example.simpleclock.app-cardview-1.0.0-26 C:\Users\ASUS\.gradle\caches\8.10\transforms\daeea1b29597ad9cbf3672bc58bd6283\transformed\cardview-1.0.0\res
+com.example.simpleclock.app-fragment-ktx-1.7.1-27 C:\Users\ASUS\.gradle\caches\8.10\transforms\e7fd5e7fa5c1ee1ae0163670d90e3404\transformed\fragment-ktx-1.7.1\res
+com.example.simpleclock.app-recyclerview-1.1.0-28 C:\Users\ASUS\.gradle\caches\8.10\transforms\eb517f21e70277402cc340cb2e865ddd\transformed\recyclerview-1.1.0\res
+com.example.simpleclock.app-profileinstaller-1.3.1-29 C:\Users\ASUS\.gradle\caches\8.10\transforms\ed46415b60c40a8efa31c6ebaec87a31\transformed\profileinstaller-1.3.1\res
+com.example.simpleclock.app-lifecycle-viewmodel-release-30 C:\Users\ASUS\.gradle\caches\8.10\transforms\f20e028fe83536c8774eb5901ef31a37\transformed\lifecycle-viewmodel-release\res
+com.example.simpleclock.app-savedstate-1.2.1-31 C:\Users\ASUS\.gradle\caches\8.10\transforms\f22858e797cee1cd334a8c40b649e382\transformed\savedstate-1.2.1\res
+com.example.simpleclock.app-lifecycle-runtime-ktx-release-32 C:\Users\ASUS\.gradle\caches\8.10\transforms\f69c82fbe8c8078e1946fbf28407e113\transformed\lifecycle-runtime-ktx-release\res
+com.example.simpleclock.app-resValues-33 D:\RKS C\SEM 4\KAMPERLUN\SimpleClock\SimpleClock\app\build\generated\res\resValues\debug
+com.example.simpleclock.app-packageDebugResources-34 D:\RKS C\SEM 4\KAMPERLUN\SimpleClock\SimpleClock\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.simpleclock.app-packageDebugResources-35 D:\RKS C\SEM 4\KAMPERLUN\SimpleClock\SimpleClock\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.simpleclock.app-debug-36 D:\RKS C\SEM 4\KAMPERLUN\SimpleClock\SimpleClock\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.simpleclock.app-debug-37 D:\RKS C\SEM 4\KAMPERLUN\SimpleClock\SimpleClock\app\src\debug\res
+com.example.simpleclock.app-main-38 D:\RKS C\SEM 4\KAMPERLUN\SimpleClock\SimpleClock\app\src\main\res

@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.simpleclock.app-mergeDebugResources-36:/layout/activity_alarm_ringing.xml",
+        "source": "com.example.simpleclock.app-main-39:/layout/activity_alarm_ringing.xml"
+    },
+    {
+        "merged": "com.example.simpleclock.app-mergeDebugResources-36:/layout/fragment_alarm.xml",
+        "source": "com.example.simpleclock.app-main-39:/layout/fragment_alarm.xml"
+    },
+    {
+        "merged": "com.example.simpleclock.app-mergeDebugResources-36:/layout/fragment_stopwatch.xml",
+        "source": "com.example.simpleclock.app-main-39:/layout/fragment_stopwatch.xml"
+    },
+    {
+        "merged": "com.example.simpleclock.app-mergeDebugResources-36:/layout/fragment_timer.xml",
+        "source": "com.example.simpleclock.app-main-39:/layout/fragment_timer.xml"
+    },
+    {
+        "merged": "com.example.simpleclock.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.example.simpleclock.app-main-39:/layout/activity_main.xml"
+    }
+]

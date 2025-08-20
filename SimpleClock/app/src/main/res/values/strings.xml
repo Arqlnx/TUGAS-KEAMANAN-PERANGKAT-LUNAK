@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SimpleClock</string>
+    <string name="nav_alarm">Alarm</string>
+    <string name="nav_timer">Timer</string>
+    <string name="nav_stopwatch">Stopwatch</string>
+
+    <string name="alarm_ringing_title">Alarm Berbunyi!</string>
+    <string name="alarm_ringing_text">Geser untuk membuka dan hentikan alarm.</string>
+    <string name="dismiss">Matikan</string>
+    <string name="snooze_5_min">Tunda 5 menit</string>
+</resources>

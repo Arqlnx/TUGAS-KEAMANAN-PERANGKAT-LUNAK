@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_alarm"
+        android:title="@string/nav_alarm"
+        android:icon="@android:drawable/ic_lock_idle_alarm" />
+    <item
+        android:id="@+id/menu_timer"
+        android:title="@string/nav_timer"
+        android:icon="@android:drawable/ic_media_play" />
+    <item
+        android:id="@+id/menu_stopwatch"
+        android:title="@string/nav_stopwatch"
+        android:icon="@android:drawable/ic_media_pause" />
+</menu>
